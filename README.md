@@ -42,7 +42,7 @@ CMD [ "app.js" ]
 
 - wolfi-base (for debug variant)
 - wolfi-baselayout (for nondebug variant)
-- nodejs-[18|20|22|23|24]
+- nodejs-[18|20|22|23|24|26]
 
 ## Image versioning
 
