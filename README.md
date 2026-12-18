@@ -4,7 +4,7 @@
 ## Usage
 
 ```dockerfile
-FROM node:18-slim AS builder
+FROM node:24-slim AS builder
 
 WORKDIR /app
 
@@ -15,7 +15,7 @@ COPY . .
 RUN yarn install
 
 
-FROM pmoscode/nodejs-18-debug:dev
+FROM pmoscode/nodejs-24-debug:dev
 
 COPY --chown=nonroot:nonroot --from=builder /app/ ./
 
@@ -42,7 +42,7 @@ CMD [ "app.js" ]
 
 - wolfi-base (for debug variant)
 - wolfi-baselayout (for nondebug variant)
-- nodejs-[18|20|22|23|24|26]
+- nodejs-[20|22|24|26]
 
 ## Image versioning
 
